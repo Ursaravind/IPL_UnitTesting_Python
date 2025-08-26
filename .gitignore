@@ -1,0 +1,14 @@
+# Python artifacts
+pycache/ *.pyc *.pyo *.pyd .Python *.egg-info/
+# Virtual environments
+venv/ 
+env/ 
+.venv/ 
+testvenv/
+
+# IDE and editor files
+
+.vscode/
+.idea/
+*.sublime-project 
+*.sublime-workspace
