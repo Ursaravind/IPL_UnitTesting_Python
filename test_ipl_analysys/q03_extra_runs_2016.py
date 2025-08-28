@@ -7,8 +7,8 @@ import csv
 import unittest
 from bar_plots import plot
 
-MATCHES_CSV = "data/matches.csv"
-DELIVERIES_CSV = "data/deliveries.csv"
+MATCHES_CSV = "data/mock_matches.csv"
+DELIVERIES_CSV = "data/mock_deliveries.csv"
 
 
 def calculate_extra_runs_2016(matches_file, deliveries_file):
@@ -47,16 +47,7 @@ class TestExtraRuns2016(unittest.TestCase):
         """Test if calculated results match expected teams and values."""
         result = calculate_extra_runs_2016(MATCHES_CSV, DELIVERIES_CSV)
 
-        expected = {
-            "Rising Pune Supergiants": 108,
-            "Mumbai Indians": 102,
-            "Kolkata Knight Riders": 122,
-            "Delhi Daredevils": 106,
-            "Gujarat Lions": 98,
-            "Kings XI Punjab": 100,
-            "Sunrisers Hyderabad": 107,
-            "Royal Challengers Bangalore": 156,
-        }
+        expected = {"Sunrisers Hyderabad": 3}
 
         for team, runs in result.items():
             self.assertIn(team, expected, f"Unexpected team: {team}")

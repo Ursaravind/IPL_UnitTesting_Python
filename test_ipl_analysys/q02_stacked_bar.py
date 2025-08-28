@@ -7,7 +7,7 @@ import csv
 import unittest
 import matplotlib.pyplot as plt
 
-MATCHES_CSV = "data/matches.csv"
+MATCHES_CSV = "data/mock_matches.csv"
 
 
 def wins_per_team_per_year(data_path):
@@ -71,40 +71,30 @@ class TestWinsPerTeam(unittest.TestCase):
     """Unit tests for wins_per_team_per_year."""
 
     def test_wins_per_team_per_year(self):
-        """Validate that results contain expected seasons and team formats."""
+        """Validate that results contain expected seasons, teams, and win counts."""
         result = wins_per_team_per_year(MATCHES_CSV)
 
         expected = {
-            "2017": {
-                "Sunrisers Hyderabad": 8,
-                "Rising Pune Supergiant": 10,
-                "Kolkata Knight Riders": 9,
-                "Kings XI Punjab": 7,
-                "Royal Challengers Bangalore": 3,
-                "Mumbai Indians": 12,
-                "Delhi Daredevils": 6,
-                "Gujarat Lions": 4,
-            },
-            "2008": {
-                "Kolkata Knight Riders": 6,
-                "Chennai Super Kings": 9,
-                "Delhi Daredevils": 7,
-                "Royal Challengers Bangalore": 4,
-                "Rajasthan Royals": 13,
-                "Kings XI Punjab": 10,
-                "Deccan Chargers": 2,
-                "Mumbai Indians": 7,
-            },
+            "2008": {"Kolkata Knight Riders": 1},
+            "2009": {"Royal Challengers Bangalore": 1},
+            "2014": {"Kolkata Knight Riders": 1},
+            "2015": {"Kolkata Knight Riders": 1},
+            "2016":{"Sunrisers Hyderabad": 1},
+            "2017": {"Sunrisers Hyderabad": 1, "Rising Pune Supergiant": 1}
         }
 
         for season, teams in expected.items():
             self.assertIn(season, result, f"Season {season} not found in result")
-            for team in teams:
+            for team, expected_wins in teams.items():
                 self.assertIn(team, result[season], f"Team {team} missing in {season}")
+                self.assertEqual(
+                    result[season][team],
+                    expected_wins,
+                    f"Win count for {team} in {season} incorrect"
+                )
 
         for season in result.keys():
             self.assertTrue(season.isdigit(), f"Season {season} is not a valid year")
-
 
 if __name__ == "__main__":
     unittest.main(argv=[""], exit=False)

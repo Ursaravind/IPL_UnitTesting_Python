@@ -7,7 +7,7 @@ import csv
 import unittest
 from bar_plots import plot
 
-MATCHES_CSV = "data/matches.csv"
+MATCHES_CSV = "data/mock_matches.csv"
 
 
 def total_ipl_matches_played(data_path):
@@ -39,10 +39,11 @@ class TestTotalIPLMatchesPlayed(unittest.TestCase):
         """
         result = total_ipl_matches_played(MATCHES_CSV)
         expected = {
-            "2008": 58,
-            "2015": 59,
-            "2016": 60,
-            "2009": 57,
+            "2008": 1,
+            "2009": 1,
+            "2014": 1,
+            "2015": 1,
+            "2017": 2,
         }
         for season, count in expected.items():
             self.assertEqual(

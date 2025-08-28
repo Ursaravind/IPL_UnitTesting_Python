@@ -1,0 +1,36 @@
+match_id,inning,batting_team,bowling_team,over,ball,batsman,non_striker,bowler,is_super_over,wide_runs,bye_runs,legbye_runs,noball_runs,penalty_runs,batsman_runs,extra_runs,total_runs,player_dismissed,dismissal_kind,fielder
+1,1,Sunrisers Hyderabad,Royal Challengers Bangalore,2,4,DA Warner,S Dhawan,A Choudhary,0,0,0,0,0,0,6,0,6,,
+1,1,Sunrisers Hyderabad,Royal Challengers Bangalore,2,5,DA Warner,S Dhawan,A Choudhary,0,0,0,0,0,0,0,0,0,DA Warner,caught,Mandeep Singh
+1,1,Sunrisers Hyderabad,Royal Challengers Bangalore,6,4,S Dhawan,MC Henriques,SR Watson,0,0,0,0,0,0,4,0,4,,
+1,1,Sunrisers Hyderabad,Royal Challengers Bangalore,11,3,S Dhawan,MC Henriques,STR Binny,0,0,0,0,0,0,0,0,0,S Dhawan,caught,Sachin Baby
+1,1,Sunrisers Hyderabad,Royal Challengers Bangalore,15,3,Yuvraj Singh,MC Henriques,S Aravind,0,0,0,0,0,0,6,0,6,,
+2,2,Mumbai Indians,Rising Pune Supergiant,1,1,PA Patel,JC Buttler,AB Dinda,0,0,0,0,0,0,4,0,4,,
+2,2,Mumbai Indians,Rising Pune Supergiant,3,2,JC Buttler,PA Patel,DL Chahar,0,0,0,0,0,0,6,0,6,,
+2,2,Mumbai Indians,Rising Pune Supergiant,5,3,PA Patel,JC Buttler,Imran Tahir,0,0,0,0,0,0,0,0,0,PA Patel,caught,AM Rahane
+2,2,Mumbai Indians,Rising Pune Supergiant,8,1,N Rana,RG Sharma,BA Stokes,0,0,0,0,0,0,4,0,4,,
+2,2,Mumbai Indians,Rising Pune Supergiant,10,4,RG Sharma,N Rana,Imran Tahir,0,0,0,0,0,0,0,0,0,RG Sharma,caught,SPD Smith
+60,1,Kolkata Knight Riders,Royal Challengers Bangalore,1,1,SC Ganguly,BB McCullum,JH Kallis,0,0,0,0,0,0,0,0,0,,
+60,1,Kolkata Knight Riders,Royal Challengers Bangalore,2,3,BB McCullum,SC Ganguly,Z Khan,0,0,0,0,0,0,6,0,6,,
+60,1,Kolkata Knight Riders,Royal Challengers Bangalore,4,2,BB McCullum,SC Ganguly,P Kumar,0,0,0,0,0,0,4,0,4,,
+60,1,Kolkata Knight Riders,Royal Challengers Bangalore,6,5,BB McCullum,SC Ganguly,AA Noffke,0,0,0,0,0,0,6,0,6,,
+60,1,Kolkata Knight Riders,Royal Challengers Bangalore,10,1,BB McCullum,SC Ganguly,JH Kallis,0,0,0,0,0,0,0,0,0,SC Ganguly,caught,CL White
+119,1,Royal Challengers Bangalore,Rajasthan Royals,1,1,JH Kallis,PA Patel,YK Pathan,0,0,0,0,0,0,4,0,4,,
+119,1,Royal Challengers Bangalore,Rajasthan Royals,3,2,PA Patel,JH Kallis,SR Watson,0,0,0,0,0,0,0,0,0,PA Patel,caught,SK Warne
+119,1,Royal Challengers Bangalore,Rajasthan Royals,5,3,R Dravid,JH Kallis,MM Patel,0,0,0,0,0,0,6,0,6,,
+119,1,Royal Challengers Bangalore,Rajasthan Royals,7,1,R Dravid,JH Kallis,SR Watson,0,0,0,0,0,0,4,0,4,,
+119,1,Royal Challengers Bangalore,Rajasthan Royals,9,2,JH Kallis,R Dravid,SK Warne,0,0,0,0,0,0,0,0,0,JH Kallis,caught,GC Smith
+458,1,Kolkata Knight Riders,Mumbai Indians,1,1,G Gambhir,MK Pandey,JJ Bumrah,0,0,0,0,0,0,4,0,4,,
+458,1,Kolkata Knight Riders,Mumbai Indians,2,3,G Gambhir,MK Pandey,MJ McClenaghan,0,0,0,0,0,0,6,0,6,,
+458,1,Kolkata Knight Riders,Mumbai Indians,4,2,G Gambhir,MK Pandey,JJ Bumrah,0,0,0,0,0,0,0,0,0,G Gambhir,caught,PA Patel
+458,1,Kolkata Knight Riders,Mumbai Indians,6,1,MK Pandey,RV Uthappa,Harbhajan Singh,0,0,0,0,0,0,4,0,4,,
+458,1,Kolkata Knight Riders,Mumbai Indians,8,4,RV Uthappa,MK Pandey,SL Malinga,0,0,0,0,0,0,0,0,0,RV Uthappa,caught,PA Patel
+636,1,Kolkata Knight Riders,Delhi Daredevils,1,1,RV Uthappa,G Gambhir,CH Morris,0,1,0,0,0,0,0,1,1,,
+636,1,Kolkata Knight Riders,Delhi Daredevils,2,3,G Gambhir,RV Uthappa,Z Khan,0,0,0,0,0,0,4,0,4,,
+636,1,Kolkata Knight Riders,Delhi Daredevils,3,2,RV Uthappa,G Gambhir,PP Chawla,0,0,0,0,0,0,6,0,6,,
+636,1,Kolkata Knight Riders,Delhi Daredevils,5,1,G Gambhir,RV Uthappa,CR Brathwaite,0,0,0,0,0,0,0,0,0,G Gambhir,caught,SV Samson
+636,1,Kolkata Knight Riders,Delhi Daredevils,7,4,MK Pandey,RV Uthappa,A Mishra,0,0,0,1,0,0,0,1,1,,
+637,2,Royal Challengers Bangalore,Sunrisers Hyderabad,15,5,SR Watson,KL Rahul,MC Henriques,0,0,0,0,0,0,6,0,6,,
+637,2,Royal Challengers Bangalore,Sunrisers Hyderabad,16,3,KL Rahul,SR Watson,BCJ Cutting,0,0,0,0,0,0,0,0,0,KL Rahul,bowled,
+637,2,Royal Challengers Bangalore,Sunrisers Hyderabad,17,1,SR Watson,Sachin Baby,Mustafizur Rahman,0,1,0,0,0,0,0,1,1,,
+637,2,Royal Challengers Bangalore,Sunrisers Hyderabad,18,5,STR Binny,Sachin Baby,B Kumar,0,0,0,1,0,0,0,1,1,,
+637,2,Royal Challengers Bangalore,Sunrisers Hyderabad,19,4,CJ Jordan,Sachin Baby,Mustafizur Rahman,0,0,0,1,0,0,0,1,1,,
